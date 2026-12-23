@@ -1,0 +1,256 @@
+{
+  "carbon": {
+    "$description": "IBM Carbon Design System motion tokens",
+    "duration": {
+      "$type": "duration",
+      "fast-01": {
+        "$value": {
+          "value": 70,
+          "unit": "ms"
+        }
+      },
+      "fast-02": {
+        "$value": {
+          "value": 110,
+          "unit": "ms"
+        }
+      },
+      "moderate-01": {
+        "$value": {
+          "value": 150,
+          "unit": "ms"
+        }
+      },
+      "moderate-02": {
+        "$value": {
+          "value": 240,
+          "unit": "ms"
+        }
+      },
+      "slow-01": {
+        "$value": {
+          "value": 400,
+          "unit": "ms"
+        }
+      },
+      "slow-02": {
+        "$value": {
+          "value": 700,
+          "unit": "ms"
+        }
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard-productive": {
+        "$value": [
+          0.2,
+          0,
+          0.38,
+          0.9
+        ]
+      },
+      "entrance-productive": {
+        "$value": [
+          0,
+          0,
+          0.38,
+          0.9
+        ]
+      },
+      "exit-productive": {
+        "$value": [
+          0.2,
+          0,
+          1,
+          0.9
+        ]
+      },
+      "standard-expressive": {
+        "$value": [
+          0.4,
+          0.14,
+          0.3,
+          1
+        ]
+      },
+      "entrance-expressive": {
+        "$value": [
+          0,
+          0,
+          0.3,
+          1
+        ]
+      },
+      "exit-expressive": {
+        "$value": [
+          0.4,
+          0.14,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "material3": {
+    "$description": "Material 3 tokens as published for Material Components Android",
+    "duration": {
+      "$type": "duration",
+      "short2": {
+        "$value": {
+          "value": 100,
+          "unit": "ms"
+        }
+      },
+      "short4": {
+        "$value": {
+          "value": 200,
+          "unit": "ms"
+        }
+      },
+      "medium2": {
+        "$value": {
+          "value": 300,
+          "unit": "ms"
+        }
+      },
+      "medium4": {
+        "$value": {
+          "value": 400,
+          "unit": "ms"
+        }
+      },
+      "long2": {
+        "$value": {
+          "value": 500,
+          "unit": "ms"
+        }
+      },
+      "extra-long4": {
+        "$value": {
+          "value": 1000,
+          "unit": "ms"
+        }
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard": {
+        "$value": [
+          0.2,
+          0,
+          0,
+          1
+        ]
+      },
+      "standard-decelerate": {
+        "$value": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "standard-accelerate": {
+        "$value": [
+          0.3,
+          0,
+          1,
+          1
+        ]
+      },
+      "emphasized-decelerate": {
+        "$value": [
+          0.05,
+          0.7,
+          0.1,
+          1
+        ]
+      },
+      "emphasized-accelerate": {
+        "$value": [
+          0.3,
+          0,
+          0.8,
+          0.15
+        ]
+      }
+    }
+  },
+  "video": {
+    "$description": "Starting values for UI shown in a video. Editorial choices, not a standard: adjust by watching the render",
+    "duration": {
+      "$type": "duration",
+      "press": {
+        "$value": {
+          "value": 100,
+          "unit": "ms"
+        },
+        "$description": "button held down"
+      },
+      "press-response": {
+        "$value": {
+          "value": 100,
+          "unit": "ms"
+        },
+        "$description": "pressed state visible after mouse down"
+      },
+      "ripple": {
+        "$value": {
+          "value": 400,
+          "unit": "ms"
+        }
+      },
+      "menu-enter": {
+        "$value": {
+          "value": 200,
+          "unit": "ms"
+        }
+      },
+      "panel-enter": {
+        "$value": {
+          "value": 300,
+          "unit": "ms"
+        }
+      },
+      "panel-exit": {
+        "$value": {
+          "value": 200,
+          "unit": "ms"
+        }
+      },
+      "page-change": {
+        "$value": {
+          "value": 400,
+          "unit": "ms"
+        }
+      },
+      "read-hold": {
+        "$value": {
+          "value": 800,
+          "unit": "ms"
+        },
+        "$description": "minimum rest after a new result appears"
+      },
+      "spinner": {
+        "$value": {
+          "value": 900,
+          "unit": "ms"
+        },
+        "$description": "one simulated wait"
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "enter": {
+        "$value": "{carbon.easing.entrance-expressive}"
+      },
+      "exit": {
+        "$value": "{carbon.easing.exit-expressive}"
+      },
+      "move": {
+        "$value": "{carbon.easing.standard-expressive}"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "fps": 30,
+  "seed": 11,
+  "canvas": {"width": 1920, "height": 1080},
+  "start": [1500, 900],
+  "defaults": {"pace": 1.0, "settle_ms": 120, "press_ms": 100, "after_ms": 250},
+  "steps": [
+    {"action": "click", "target": {"x": 1560, "y": 120, "w": 220, "h": 56}},
+    {"action": "scroll", "delta": 480, "duration_ms": 700},
+    {"action": "drag", "target": {"x": 360, "y": 420, "w": 420, "h": 80}, "to": {"x": 900, "y": 420, "w": 420, "h": 80}},
+    {"action": "double-click", "target": {"x": 940, "y": 600, "w": 300, "h": 44}}
+  ]
+}

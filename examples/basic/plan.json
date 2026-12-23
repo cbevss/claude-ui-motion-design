@@ -1,0 +1,10 @@
+{
+  "fps": 60,
+  "seed": 3,
+  "canvas": {"width": 1920, "height": 1080},
+  "start": [260, 880],
+  "steps": [
+    {"action": "click", "target": {"x": 1500, "y": 180, "w": 240, "h": 64}},
+    {"action": "click", "target": {"x": 700, "y": 520, "w": 48, "h": 48}}
+  ]
+}

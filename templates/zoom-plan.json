@@ -1,0 +1,13 @@
+{
+  "fps": 30,
+  "canvas": {"width": 1920, "height": 1080},
+  "output": {"width": 1920, "height": 1080},
+  "padding": 0.12,
+  "max_zoom": 2.5,
+  "shots": [
+    {"at_s": 0.5, "target": {"x": 1200, "y": 160, "w": 620, "h": 760}},
+    {"at_s": 2.5, "target": {"x": 80, "y": 700, "w": 520, "h": 300}},
+    {"at_s": 4.5, "target": "full"}
+  ],
+  "tail_s": 0.5
+}
